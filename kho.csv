@@ -1,52 +1,80 @@
-ma,ten,nam,the_loai,dao_dien,diem_chung
-P01,Smile,2022,Kinh dị|Tâm lý,Parker Finn,6.5
-P02,The Substance,2024,Kinh dị|Khoa học viễn tưởng|Tâm lý,Coralie Fargeat,7.2
-P03,Dune: Part One,2021,Hành động|Phiêu lưu|Khoa học viễn tưởng,Denis Villeneuve,8.0
-P04,Arrival,2016,Khoa học viễn tưởng|Tâm lý,Denis Villeneuve,7.9
-P05,Everything Everywhere All at Once,2022,Hành động|Phiêu lưu|Hài hước|Khoa học viễn tưởng,Daniel Kwan & Daniel Scheinert,7.8
-P06,Spider-Man: Across the Spider-Verse,2023,Hoạt hình|Hành động|Phiêu lưu|Khoa học viễn tưởng,Joaquim Dos Santos,8.6
-P07,Poor Things,2023,Hài hước|Tâm lý|Khoa học viễn tưởng,Yorgos Lanthimos,7.8
-P08,The Favourite,2018,Hài hước|Tâm lý,Yorgos Lanthimos,7.5
-P09,Puss in Boots: The Last Wish,2022,Hoạt hình|Phiêu lưu|Hài hước,Joel Crawford,7.8
-P10,Barbie,2023,Phiêu lưu|Hài hước,Greta Gerwig,6.8
-P11,Oppenheimer,2023,Tâm lý,Christopher Nolan,8.3
-P12,Talk to Me,2022,Kinh dị|Tâm lý,Danny & Michael Philippou,7.1
-P13,Dungeons & Dragons: Honor Among Thieves,2023,Hành động|Phiêu lưu|Hài hước,John Francis Daley & Jonathan Goldstein,7.2
-P14,The Boy and the Heron,2023,Hoạt hình|Phiêu lưu|Tâm lý,Hayao Miyazaki,7.5
-P15,Nope,2022,Kinh dị|Khoa học viễn tưởng|Tâm lý,Jordan Peele,6.8
-P16,Snowpiercer,2013,Hành động|Khoa học viễn tưởng|Tâm lý,Bong Joon-ho,7.1
-P17,Knives Out,2019,Hài hước|Tâm lý|Hình sự,Rian Johnson,7.9
-P18,Memories of Murder,2003,Hình sự|Tâm lý,Bong Joon-ho,8.1
-P19,Can This Love Be Translated?,2026,Hài hước|Lãng mạn,Yoo Young-eun,7.8
-P20,Miss Peregrine's Home for Peculiar Children,2016,Kỳ ảo|Kinh dị|Khoa học viễn tưởng,Tim Burton,6.7
-P21,10 Things I Hate About You,1999,Hài hước|Lãng mạn,Gil Junger,7.4
-P22,Bridge to Terabithia,2007,Phiêu lưu|Kỳ ảo,Gábor Csupó,7.2
-P23,Stranger Things,2016,Kinh dị|Khoa học viễn tưởng,The Duffer Brothers,8.6
-P24,Corpse Bride,2005,Hoạt hình|Kỳ ảo,Tim Burton,7.4
-P25,Coraline,2009,Hoạt hình|Kinh dị,Henry Selick,7.8
-P26,Little Women,2019,Tâm lý|Lãng mạn,Greta Gerwig,7.8
-P27,Frankenweenie,2012,Hoạt hình|Kinh dị|Khoa học viễn tưởng|Hài hước|Kỳ ảo,Tim Burton,6.9
-P28,ParaNorman,2012,Hoạt hình|Kinh dị|Hài hước|Phiêu lưu,Sam Fell & Chris Butler,7.0
-P29,Monsters Inc.,2001,Hoạt hình|Hài hước|Phiêu lưu,Pete Docter,8.1
-P30,Wednesday,2022,Kinh dị|Kỳ ảo|Phiêu lưu,Tim Burton,8.0
-P31,Lady Bird,2017,Hài hước|Tâm lý,Greta Gerwig,7.4
-P32,Whiplash,2014,Tâm lý,Damien Chazelle,8.5
-P33,Mean Girls,2004,Hài hước,Mark Waters,7.1
-P34,Call Me by Your Name,2017,Lãng mạn|Tâm lý,Luca Guadagnino,7.8
-P35,Dune: Part Two,2024,Hành động|Phiêu lưu|Khoa học viễn tưởng,Denis Villeneuve,8.5
-P36,Inside Out 2,2024,Hoạt hình|Hài hước|Tâm lý,Kelsey Mann,7.6
-P37,Parasite,2019,Tâm lý|Hài hước|Hình sự,Bong Joon-ho,8.5
-P38,Get Out,2017,Kinh dị|Tâm lý,Jordan Peele,7.8
-P39,Blade Runner 2049,2017,Hành động|Khoa học viễn tưởng|Tâm lý,Denis Villeneuve,8.0
-P40,Interstellar,2014,Phiêu lưu|Tâm lý|Khoa học viễn tưởng,Christopher Nolan,8.7
-P41,Inception,2010,Hành động|Phiêu lưu|Khoa học viễn tưởng,Christopher Nolan,8.8
-P42,Spirited Away,2001,Hoạt hình|Phiêu lưu|Kỳ ảo,Hayao Miyazaki,8.6
-P43,Coco,2017,Hoạt hình|Phiêu lưu|Kỳ ảo,Lee Unkrich,8.4
-P44,La La Land,2016,Hài hước|Tâm lý|Lãng mạn,Damien Chazelle,8.0
-P45,Okja,2017,Hành động|Phiêu lưu|Khoa học viễn tưởng|Tâm lý,Bong Joon-ho,7.3
-P46,John Wick: Chapter 4,2023,Hành động|Hình sự,Chad Stahelski,7.7
-P47,The Batman,2022,Hành động|Hình sự|Tâm lý,Matt Reeves,7.8
-P48,Hereditary,2018,Kinh dị|Tâm lý,Ari Aster,7.3
-P49,Midsommar,2019,Kinh dị|Tâm lý,Ari Aster,7.1
-P50,Past Lives,2023,Tâm lý|Lãng mạn,Celine Song,7.8
-P51,Howl's Moving Castle,2004,Hoạt hình|Phiêu lưu|Kỳ ảo|Lãng mạn,Hayao Miyazaki,8.2
+ma,ten,nam,the_loai,dao_dien,thoi_luong,diem_chung,mo_ta
+P01,Smile,2022,Kinh dị|Tâm lý,Parker Finn,115,6.5,Bác sĩ tâm lý bị ám ảnh bởi nụ cười đáng sợ sau một sự việc lạ.
+P02,The Substance,2024,Kinh dị|Khoa học viễn tưởng|Tâm lý,Coralie Fargeat,141,7.2,Ngôi sao truyền hình dùng một loại thuốc để có phiên bản trẻ hơn của mình.
+P03,Dune: Part One,2021,Hành động|Phiêu lưu|Khoa học viễn tưởng,Denis Villeneuve,155,8.0,Cậu bé Paul theo gia đình đến hành tinh sa mạc đầy hiểm nguy.
+P04,Arrival,2016,Khoa học viễn tưởng|Tâm lý,Denis Villeneuve,116,7.9,Nhà ngôn ngữ học tìm cách giao tiếp với người ngoài hành tinh vừa đến.
+P05,Everything Everywhere All at Once,2022,Hành động|Phiêu lưu|Hài hước|Khoa học viễn tưởng,Daniel Kwan & Daniel Scheinert,139,7.8,Một chủ tiệm giặt là phải cứu đa vũ trụ khỏi sự hỗn loạn.
+P06,Spider-Man: Across the Spider-Verse,2023,Hoạt hình|Hành động|Phiêu lưu|Khoa học viễn tưởng,Joaquim Dos Santos,140,8.6,Miles Morales du hành giữa nhiều vũ trụ và gặp nhiều phiên bản Người Nhện.
+P07,Poor Things,2023,Hài hước|Tâm lý|Khoa học viễn tưởng,Yorgos Lanthimos,141,7.8,Một cô gái được hồi sinh khám phá thế giới theo cách riêng của mình.
+P08,The Favourite,2018,Hài hước|Tâm lý,Yorgos Lanthimos,119,7.5,Hai người phụ nữ tranh giành sự sủng ái của nữ hoàng nước Anh.
+P09,Puss in Boots: The Last Wish,2022,Hoạt hình|Phiêu lưu|Hài hước,Joel Crawford,102,7.8,Chú mèo đi hia tìm điều ước để lấy lại những mạng sống đã mất.
+P10,Barbie,2023,Phiêu lưu|Hài hước,Greta Gerwig,114,6.8,Barbie rời thế giới búp bê để tìm ý nghĩa của bản thân ngoài đời thật.
+P11,Oppenheimer,2023,Tâm lý,Christopher Nolan,180,8.3,Câu chuyện về nhà vật lý đứng sau việc chế tạo bom nguyên tử.
+P12,Talk to Me,2022,Kinh dị|Tâm lý,Danny & Michael Philippou,95,7.1,Nhóm bạn trẻ chơi trò gọi hồn rồi gặp hậu quả đáng sợ.
+P13,Dungeons & Dragons: Honor Among Thieves,2023,Hành động|Phiêu lưu|Hài hước,John Francis Daley & Jonathan Goldstein,134,7.2,Nhóm phiêu lưu gồm kẻ trộm và chiến binh tìm lại một báu vật cổ.
+P14,The Boy and the Heron,2023,Hoạt hình|Phiêu lưu|Tâm lý,Hayao Miyazaki,124,7.5,Cậu bé mất mẹ bước vào một thế giới kỳ lạ cùng một con diệc.
+P15,Nope,2022,Kinh dị|Khoa học viễn tưởng|Tâm lý,Jordan Peele,130,6.8,Hai anh em chủ trại ngựa phát hiện vật thể lạ trên bầu trời.
+P16,Snowpiercer,2013,Hành động|Khoa học viễn tưởng|Tâm lý,Bong Joon-ho,126,7.1,Những người sống sót trên chuyến tàu băng giá nổi dậy chống lại tầng lớp trên.
+P17,Knives Out,2019,Hài hước|Tâm lý|Hình sự,Rian Johnson,130,7.9,Thám tử điều tra cái chết bí ẩn của một nhà văn trinh thám giàu có.
+P18,Memories of Murder,2003,Hình sự|Tâm lý,Bong Joon-ho,132,8.1,Hai thám tử truy tìm kẻ giết người hàng loạt ở vùng quê Hàn Quốc.
+P19,Can This Love Be Translated?,2026,Hài hước|Lãng mạn,Yoo Young-eun,60,7.8,Chuyện tình lãng mạn xoay quanh ngôn ngữ và sự thấu hiểu.
+P20,Miss Peregrine's Home for Peculiar Children,2016,Kỳ ảo|Kinh dị|Khoa học viễn tưởng,Tim Burton,127,6.7,Cậu bé tìm thấy ngôi nhà bí ẩn có những đứa trẻ với khả năng đặc biệt.
+P21,10 Things I Hate About You,1999,Hài hước|Lãng mạn,Gil Junger,97,7.4,Chàng trai tìm cách hẹn hò với cô gái cá tính ở trường trung học.
+P22,Bridge to Terabithia,2007,Phiêu lưu|Kỳ ảo,Gábor Csupó,95,7.2,Hai đứa trẻ tạo ra một vương quốc tưởng tượng trong khu rừng gần nhà.
+P23,Stranger Things,2016,Kinh dị|Khoa học viễn tưởng,The Duffer Brothers,50,8.6,Nhóm trẻ em điều tra sự mất tích bí ẩn và những hiện tượng siêu nhiên.
+P24,Corpse Bride,2005,Hoạt hình|Kỳ ảo,Tim Burton,77,7.4,Chàng trai lỡ đeo nhẫn cưới cho cô dâu xác chết ở thế giới bên kia.
+P25,Coraline,2009,Hoạt hình|Kinh dị,Henry Selick,100,7.8,Cô bé khám phá cánh cửa dẫn tới một thế giới song song đáng ngờ.
+P26,Little Women,2019,Tâm lý|Lãng mạn,Greta Gerwig,135,7.8,Bốn chị em nhà March lớn lên và theo đuổi ước mơ riêng.
+P27,Frankenweenie,2012,Hoạt hình|Kinh dị|Khoa học viễn tưởng|Hài hước|Kỳ ảo,Tim Burton,87,6.9,Cậu bé tìm cách hồi sinh chú chó cưng đã chết bằng khoa học.
+P28,ParaNorman,2012,Hoạt hình|Kinh dị|Hài hước|Phiêu lưu,Sam Fell & Chris Butler,92,7.0,Cậu bé nhìn thấy ma phải cứu thị trấn khỏi một lời nguyền cổ.
+P29,Monsters Inc.,2001,Hoạt hình|Hài hước|Phiêu lưu,Pete Docter,92,8.1,Hai quái vật làm việc ở nhà máy năng lượng gặp một cô bé loài người.
+P30,Wednesday,2022,Kinh dị|Kỳ ảo|Phiêu lưu,Tim Burton,50,8.0,Cô gái cá tính theo học ở một ngôi trường kỳ lạ và điều tra các vụ án.
+P31,Lady Bird,2017,Hài hước|Tâm lý,Greta Gerwig,94,7.4,Cô học sinh cuối cấp muốn rời quê nhà và có mối quan hệ khó với mẹ.
+P32,Whiplash,2014,Tâm lý,Damien Chazelle,107,8.5,Sinh viên chơi trống chịu áp lực khắc nghiệt từ người thầy nghiêm khắc.
+P33,Mean Girls,2004,Hài hước,Mark Waters,97,7.1,Cô gái mới chuyển trường bị cuốn vào nhóm bạn nổi tiếng nhưng độc đoán.
+P34,Call Me by Your Name,2017,Lãng mạn|Tâm lý,Luca Guadagnino,132,7.8,Mối tình mùa hè giữa một chàng trai trẻ và một nghiên cứu sinh ở Ý.
+P35,Dune: Part Two,2024,Hành động|Phiêu lưu|Khoa học viễn tưởng,Denis Villeneuve,166,8.5,Paul hợp sức với người dân sa mạc để trả thù và giành lại vị trí.
+P36,Inside Out 2,2024,Hoạt hình|Hài hước|Tâm lý,Kelsey Mann,96,7.6,Riley bước vào tuổi thiếu niên và có thêm nhiều cảm xúc mới.
+P37,Parasite,2019,Tâm lý|Hài hước|Hình sự,Bong Joon-ho,132,8.5,Gia đình nghèo từng bước len vào cuộc sống của một gia đình giàu có.
+P38,Get Out,2017,Kinh dị|Tâm lý,Jordan Peele,104,7.8,Chàng trai da đen đến nhà bạn gái và phát hiện bí mật đáng sợ.
+P39,Blade Runner 2049,2017,Hành động|Khoa học viễn tưởng|Tâm lý,Denis Villeneuve,164,8.0,Một người săn người nhân bản khám phá bí mật có thể thay đổi xã hội.
+P40,Interstellar,2014,Phiêu lưu|Tâm lý|Khoa học viễn tưởng,Christopher Nolan,169,8.7,Nhóm phi hành gia du hành qua hố sâu để tìm hành tinh mới cho loài người.
+P41,Inception,2010,Hành động|Phiêu lưu|Khoa học viễn tưởng,Christopher Nolan,148,8.8,Tên trộm chuyên đánh cắp bí mật trong giấc mơ nhận nhiệm vụ cấy ý tưởng.
+P42,Spirited Away,2001,Hoạt hình|Phiêu lưu|Kỳ ảo,Hayao Miyazaki,125,8.6,Cô bé lạc vào thế giới thần linh và tìm cách cứu cha mẹ.
+P43,Coco,2017,Hoạt hình|Phiêu lưu|Kỳ ảo,Lee Unkrich,105,8.4,Cậu bé yêu âm nhạc lạc vào thế giới của người đã khuất.
+P44,La La Land,2016,Hài hước|Tâm lý|Lãng mạn,Damien Chazelle,128,8.0,Nghệ sĩ piano và cô diễn viên trẻ theo đuổi ước mơ ở Los Angeles.
+P45,Okja,2017,Hành động|Phiêu lưu|Khoa học viễn tưởng|Tâm lý,Bong Joon-ho,120,7.3,Cô bé quyết tâm cứu chú siêu lợn khỏi một tập đoàn lớn.
+P46,John Wick: Chapter 4,2023,Hành động|Hình sự,Chad Stahelski,169,7.7,John Wick tiếp tục đối đầu với tổ chức Hội Đồng Tối Cao.
+P47,The Batman,2022,Hành động|Hình sự|Tâm lý,Matt Reeves,176,7.8,Batman điều tra chuỗi vụ giết người do một kẻ bí ẩn gây ra ở Gotham.
+P48,Hereditary,2018,Kinh dị|Tâm lý,Ari Aster,127,7.3,Một gia đình đối mặt với những bí mật đáng sợ sau cái chết của bà ngoại.
+P49,Midsommar,2019,Kinh dị|Tâm lý,Ari Aster,148,7.1,Nhóm bạn đến lễ hội mùa hè ở Thụy Điển và gặp nghi lễ kỳ lạ.
+P50,Past Lives,2023,Tâm lý|Lãng mạn,Celine Song,106,7.8,Hai người bạn thời thơ ấu gặp lại nhau sau nhiều năm xa cách.
+P51,Howl's Moving Castle,2004,Hoạt hình|Phiêu lưu|Kỳ ảo|Lãng mạn,Hayao Miyazaki,119,8.2,Cô gái bị nguyền thành bà lão tìm đến lâu đài di động của pháp sư Howl.
+P52,Sicario,2015,Hành động|Hình sự|Tâm lý,Denis Villeneuve,121,7.6,Một nữ đặc vụ FBI tham gia chiến dịch bí mật chống băng đảng ma túy ở biên giới.
+P53,Prisoners,2013,Hình sự|Tâm lý,Denis Villeneuve,153,8.2,Người cha đi tìm con gái bị bắt cóc và tự tay truy tìm nghi phạm.
+P54,Mother,2009,Hình sự|Tâm lý,Bong Joon-ho,129,7.7,Người mẹ nghèo tìm cách chứng minh con trai mình vô tội trong một vụ án mạng.
+P55,The Host,2006,Kinh dị|Khoa học viễn tưởng|Tâm lý,Bong Joon-ho,120,7.1,Một con quái vật xuất hiện ở sông Hàn bắt cóc một cô bé và gia đình tìm cách cứu.
+P56,Mickey 17,2025,Khoa học viễn tưởng|Hài hước|Phiêu lưu,Bong Joon-ho,137,6.9,Một nhân viên liên tục được hồi sinh để làm những công việc nguy hiểm trên hành tinh băng giá.
+P57,The Dark Knight,2008,Hành động|Hình sự|Tâm lý,Christopher Nolan,152,9.0,"Batman đối đầu với Joker, kẻ gây hỗn loạn khắp thành phố Gotham."
+P58,Memento,2000,Hình sự|Tâm lý,Christopher Nolan,113,8.4,Người đàn ông mất trí nhớ ngắn hạn đi tìm kẻ đã giết vợ mình.
+P59,The Prestige,2006,Tâm lý|Khoa học viễn tưởng,Christopher Nolan,130,8.5,Hai ảo thuật gia ganh đua và đi đến những giới hạn nguy hiểm để tạo màn trình diễn hoàn hảo.
+P60,Dunkirk,2017,Hành động|Tâm lý,Christopher Nolan,106,7.8,Hàng chục nghìn binh lính mắc kẹt trên bãi biển chờ được giải cứu trong chiến tranh.
+P61,My Neighbor Totoro,1988,Hoạt hình|Kỳ ảo|Phiêu lưu,Hayao Miyazaki,86,8.1,Hai chị em chuyển về vùng quê và gặp sinh vật rừng kỳ diệu.
+P62,Princess Mononoke,1997,Hoạt hình|Hành động|Phiêu lưu|Kỳ ảo,Hayao Miyazaki,134,8.3,Chàng trai bị nguyền tìm cách hòa giải giữa con người và các vị thần rừng.
+P63,Kiki's Delivery Service,1989,Hoạt hình|Phiêu lưu|Kỳ ảo,Hayao Miyazaki,103,7.8,Cô phù thủy nhỏ rời nhà sống tự lập và mở dịch vụ giao hàng bằng chổi bay.
+P64,Ponyo,2008,Hoạt hình|Kỳ ảo|Phiêu lưu,Hayao Miyazaki,101,7.6,Chú cá vàng nhỏ muốn trở thành người để làm bạn với cậu bé ở bờ biển.
+P65,Edward Scissorhands,1990,Kỳ ảo|Lãng mạn,Tim Burton,105,7.9,Chàng trai nhân tạo có đôi tay kéo bước vào cuộc sống ở vùng ngoại ô.
+P66,Beetlejuice,1988,Hài hước|Kỳ ảo|Kinh dị,Tim Burton,92,7.5,Cặp vợ chồng ma nhờ một con ma tinh quái đuổi gia đình mới ra khỏi nhà.
+P67,Big Fish,2003,Kỳ ảo|Phiêu lưu|Tâm lý,Tim Burton,125,8.0,Người con đi tìm sự thật phía sau những câu chuyện kỳ ảo của người cha.
+P68,Us,2019,Kinh dị|Tâm lý,Jordan Peele,116,6.8,Một gia đình bị những bản sao đáng sợ của chính họ tấn công trong kỳ nghỉ.
+P69,The Lobster,2015,Hài hước|Tâm lý|Lãng mạn,Yorgos Lanthimos,119,7.2,"Trong một xã hội kỳ lạ, người độc thân phải tìm bạn đời nếu không sẽ bị biến thành thú vật."
+P70,The Killing of a Sacred Deer,2017,Kinh dị|Tâm lý,Yorgos Lanthimos,121,7.0,Bác sĩ phẫu thuật bị một cậu bé bí ẩn ép đưa ra một lựa chọn đau đớn.
+P71,First Man,2018,Tâm lý,Damien Chazelle,141,7.2,Câu chuyện về Neil Armstrong trên hành trình đặt chân lên Mặt Trăng.
+P72,Beau Is Afraid,2023,Kinh dị|Hài hước|Tâm lý,Ari Aster,179,6.6,Người đàn ông lo âu trải qua hành trình kỳ quặc để về nhà gặp mẹ.
+P73,Up,2009,Hoạt hình|Phiêu lưu|Hài hước,Pete Docter,96,8.3,Ông lão buộc bóng bay vào nhà và cùng cậu bé phiêu lưu đến vùng đất xa.
+P74,Inside Out,2015,Hoạt hình|Hài hước|Tâm lý,Pete Docter,95,8.1,Năm cảm xúc trong đầu cô bé Riley giúp em vượt qua việc chuyển nhà.
+P75,The Nightmare Before Christmas,1993,Hoạt hình|Kỳ ảo|Kinh dị,Henry Selick,76,7.9,Vua bí ngô ở thị trấn Halloween muốn tổ chức lễ Giáng Sinh theo cách của mình.
+P76,Glass Onion,2022,Hình sự|Hài hước,Rian Johnson,139,7.2,Thám tử Benoit Blanc điều tra vụ án mạng trên hòn đảo của một tỷ phú.
+P77,Looper,2012,Khoa học viễn tưởng|Hành động|Hình sự,Rian Johnson,119,7.4,Sát thủ chuyên giết người từ tương lai bất ngờ phải đối mặt với chính mình.
+P78,John Wick: Chapter 2,2017,Hành động|Hình sự,Chad Stahelski,122,7.4,John Wick bị buộc phải nhận nhiệm vụ mới và bị truy đuổi khắp thế giới ngầm.
+P79,John Wick: Chapter 3 - Parabellum,2019,Hành động|Hình sự,Chad Stahelski,131,7.4,John Wick bị treo thưởng và phải chạy trốn khỏi các sát thủ trên khắp thế giới.
