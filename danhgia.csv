@@ -1,8 +1,10 @@
 ten_dang_nhap,ma_phim,diem_ca_nhan
 Hiep,P01,4
 Hiep,P20,5
-Hiep,P48,5
+Hiep,P48,7
+Nga,P02,7
 Nga,P10,4
-Nga,P44,5
-Tran,P14,5
+Nga,P44,3
+Tran,P14,2
 Tran,P42,5
+Tran,P50,3
